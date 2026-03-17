@@ -1,0 +1,71 @@
+import { cn } from "@/lib/utils";
+import { LucideProps } from "lucide-react";
+import { forwardRef, ReactElement } from "react";
+
+// Define the icon type using ReactElement instead of JSX.Element
+export type IconComponent = (props: LucideProps) => ReactElement;
+
+// Dynamically import icons from lucide-react
+export const Icons = {
+  spinner: forwardRef<SVGSVGElement, LucideProps>((props, ref) => {
+    const { className, ...rest } = props;
+    return (
+      <svg
+        ref={ref}
+        className={cn("animate-spin", className)}
+        fill="none"
+        viewBox="0 0 24 24"
+        {...rest}
+      >
+        <circle
+          className="opacity-25"
+          cx="12"
+          cy="12"
+          r="10"
+          stroke="currentColor"
+          strokeWidth="4"
+        ></circle>
+        <path
+          className="opacity-75"
+          fill="currentColor"
+          d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+        ></path>
+      </svg>
+    );
+  }),
+
+  gitHub: forwardRef<SVGSVGElement, LucideProps>((props, ref) => {
+    const { className, ...rest } = props;
+    return (
+      <svg
+        ref={ref}
+        className={cn("h-4 w-4", className)}
+        fill="currentColor"
+        height="24"
+        width="24"
+        viewBox="0 0 24 24"
+        {...rest}
+      >
+        <path
+          d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.306 3.437 9.8 8.205 11.387.6.112.82-.258.82-.578 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.386-1.332-1.755-1.332-1.755-1.089-.744.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.312 21.787 24 16.277 24 9.987 24 3.367 18.652.017 12.017.017z"
+        />
+      </svg>
+    );
+  }),
+
+  google: forwardRef<SVGSVGElement, LucideProps>((props, ref) => {
+    const { className, ...rest } = props;
+    return (
+      <svg
+        ref={ref}
+        className={cn("h-4 w-4", className)}
+        fill="currentColor"
+        height="24"
+        width="24"
+        viewBox="0 0 24 24"
+      >
+        <path d="M12.24 10.285V14.4h6.806c-.275 1.765-2.056 5.174-6.806 5.174-4.095 0-7.439-3.389-7.439-7.574s3.345-7.574 7.439-7.574c2.33 0 3.891.989 4.785 1.849l3.254-3.138C18.189 1.186 15.479 0 12.24 0c-6.635 0-12 5.365-12 12s5.365 12 12 12c6.926 0 11.52-4.869 11.52-11.726 0-.788-.085-1.39-.189-1.989H12.24z" />
+      </svg>
+    );
+  }),
+};
