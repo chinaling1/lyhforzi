@@ -112,7 +112,7 @@ npm start
 ## 项目结构
 
 ```
-timekeeperforzi/
+lyhforzi/
 ├── src/
 │   ├── app/                    # Next.js App Router页面
 │   │   ├── page.tsx           # 首页

@@ -1,6 +1,6 @@
-# TimeKeeper - 时间管理助手
+# VirtuaIdol - 虚拟偶像3D模型展示平台
 
-一个功能齐全的时间管理和任务跟踪应用程序，帮助用户提高工作效率和优化时间分配。
+一个功能齐全的虚拟偶像3D模型展示平台，支持多种3D模型格式，提供实时渲染和交互功能。
 
 ## 功能特性
 
@@ -8,14 +8,14 @@
 - ✅ 多语言支持（中文/英文）
 - ✅ 响应式设计
 - ✅ 深色/浅色主题切换
-- ✅ 任务管理
-- ✅ 时间追踪
-- ✅ 数据分析和报告
-- ✅ 项目管理
+- ✅ 3D模型上传和展示
+- ✅ 支持多种模型格式（GLTF、GLB、OBJ、FBX、STL、PMX）
+- ✅ 实时渲染和交互
+- ✅ 社区分享功能
 
 ## 技术栈
 
-- **前端**: Next.js 14 (App Router)
+- **前端**: Next.js 16 (App Router)
 - **样式**: Tailwind CSS + shadcn/ui
 - **数据库**: PostgreSQL (Prisma ORM)
 - **认证**: NextAuth.js
@@ -34,8 +34,8 @@
 
 1. 克隆仓库：
 ```bash
-git clone <your-repo-url>
-cd timekeeperforzi
+git clone https://github.com/chinaling1/lyhforzi.git
+cd lyhforzi
 ```
 
 2. 安装依赖：

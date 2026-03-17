@@ -41,7 +41,7 @@ export function Navbar() {
       <div className="container flex h-16 items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center space-x-2">
-          <span className="text-xl font-bold">TimeKeeper</span>
+          <span className="text-xl font-bold">VirtuaIdol</span>
         </Link>
 
         {/* Desktop Navigation */}

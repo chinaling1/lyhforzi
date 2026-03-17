@@ -83,13 +83,13 @@
     "account": "Account"
   },
   "hero": {
-    "title": "Intelligent Time Management Assistant",
-    "subtitle": "Improve your work efficiency and optimize time allocation",
+    "title": "Virtual Idol 3D Model Showcase Platform",
+    "subtitle": "Showcase and share your virtual idol 3D models",
     "cta": "Get Started",
     "secondary_cta": "Learn More"
   },
   "footer": {
-    "copyright": "© {year} TimeKeeper. All rights reserved.",
+    "copyright": "© {year} VirtuaIdol. All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Policy"

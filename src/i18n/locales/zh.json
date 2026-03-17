@@ -83,13 +83,13 @@
     "account": "账户"
   },
   "hero": {
-    "title": "智能时间管理助手",
-    "subtitle": "提升您的工作效率，优化时间分配",
+    "title": "虚拟偶像3D模型展示平台",
+    "subtitle": "展示和分享您的虚拟偶像3D模型",
     "cta": "立即开始",
     "secondary_cta": "了解更多"
   },
   "footer": {
-    "copyright": "© {year} TimeKeeper. 保留所有权利。",
+    "copyright": "© {year} VirtuaIdol. 保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie政策"
