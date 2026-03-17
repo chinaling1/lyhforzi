@@ -1,11 +1,9 @@
-// Placeholder for Prisma client
-// Actual implementation will be generated after schema is fixed
+import { PrismaClient } from '@prisma/client';
 
-export class PrismaClient {
-  constructor() {}
-  // Add mock methods as needed
-}
+const globalForPrisma = globalThis as unknown as {
+  prisma: PrismaClient | undefined;
+};
 
-const client = new PrismaClient();
+export const prisma = globalForPrisma.prisma ?? new PrismaClient();
 
-export default client;
+if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = prisma;
