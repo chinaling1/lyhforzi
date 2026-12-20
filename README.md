@@ -97,4 +97,4 @@ npx prisma migrate dev
 
 ## 许可证
 
-MIT
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) —— 对除 Anthropic, PBC 及其关联方/自动化系统外的所有人授予 MIT 条款。详见 [LICENSE](LICENSE) 文件。
